@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Shopping Link Copier"
+  },
+  "extDescription": {
+    "message": "商品名と不要なパラメーターを除いたURLをワンクリックでコピーします。"
+  },
+  "actionTitle": {
+    "message": "商品名とURLをコピー"
+  },
+  "commandCopy": {
+    "message": "商品名とURLをコピー"
+  },
+  "floatingButtonTitle": {
+    "message": "商品名とURLをコピー"
+  },
+  "unsupportedPage": {
+    "message": "このサイトには対応していません"
+  },
+  "appName": {
+    "message": "Shopping Link Copier"
+  },
+  "appSubtitle": {
+    "message": "商品名と整理したURLをワンクリックでコピー"
+  },
+  "generalSettings": {
+    "message": "一般設定"
+  },
+  "floatingEnabled": {
+    "message": "フローティングボタンを表示"
+  },
+  "floatingEnabledDesc": {
+    "message": "対応する商品ページにコピーボタンを表示します。"
+  },
+  "floatingPosition": {
+    "message": "ボタンの位置"
+  },
+  "floatingPositionDesc": {
+    "message": "商品ページでボタンをドラッグすると、位置が自動保存されます。"
+  },
+  "resetPosition": {
+    "message": "位置をリセット"
+  },
+  "copySettings": {
+    "message": "コピー設定"
+  },
+  "showNotification": {
+    "message": "コピー完了を通知"
+  },
+  "showNotificationDesc": {
+    "message": "コピーが完了すると短いメッセージを表示します。"
+  },
+  "notificationDuration": {
+    "message": "通知の表示時間"
+  },
+  "notificationDurationDesc": {
+    "message": "コピー完了の通知を表示する時間を選びます。"
+  },
+  "oneSecond": {
+    "message": "1 秒"
+  },
+  "twoSeconds": {
+    "message": "2 秒"
+  },
+  "threeSeconds": {
+    "message": "3 秒"
+  },
+  "fiveSeconds": {
+    "message": "5 秒"
+  },
+  "copyFormat": {
+    "message": "コピー形式"
+  },
+  "supportedWebsites": {
+    "message": "対応サイト"
+  },
+  "websitesDesc": {
+    "message": "サイトごとにコピー機能をオンまたはオフにできます。"
+  },
+  "version": {
+    "message": "バージョン"
+  },
+  "developer": {
+    "message": "開発者"
+  },
+  "settingsSaved": {
+    "message": "設定を保存しました"
+  },
+  "websitePchome": {
+    "message": "PChome 24h"
+  },
+  "websiteMomo": {
+    "message": "momo Shopping"
+  },
+  "websiteShopee": {
+    "message": "Shopee Taiwan"
+  },
+  "websiteYahoo": {
+    "message": "Yahoo Shopping Taiwan"
+  },
+  "websiteBooks": {
+    "message": "Books.com.tw"
+  },
+  "websiteEslite": {
+    "message": "Eslite Online"
+  },
+  "websiteEtmall": {
+    "message": "ETMall"
+  },
+  "websiteCoupang": {
+    "message": "Coupang Taiwan"
+  },
+  "appendBlankLines": {
+    "message": "URLの後に空行を追加"
+  },
+  "appendBlankLinesDesc": {
+    "message": "URLの末尾に改行を2つ追加します。初期設定ではオンです。"
+  },
+  "websiteTrplus": {
+    "message": "TRPLUS"
+  },
+  "includeStoreSource": {
+    "message": "商品名の前にストア名を追加"
+  },
+  "includeStoreSourceDesc": {
+    "message": "商品名の前に [PChome 24h購物] などを付けます。初期設定ではオンです。"
+  },
+  "websiteRuten": {
+    "message": "Ruten Marketplace"
+  },
+  "previewTitle": {
+    "message": "[ストア名] 商品名"
+  },
+  "productPageNotDetected": {
+    "message": "商品ページを認識できません"
+  },
+  "titleNotFound": {
+    "message": "商品名を取得できません"
+  },
+  "urlInvalid": {
+    "message": "有効な商品URLを取得できません"
+  },
+  "parserNotFound": {
+    "message": "このサイトの解析機能は利用できません"
+  },
+  "websiteDisabled": {
+    "message": "このサイトではコピーが無効です"
+  },
+  "copyFailed": {
+    "message": "コピーできませんでした。もう一度お試しください"
+  },
+  "copySuccess": {
+    "message": "商品名とURLをコピーしました"
+  }
+}

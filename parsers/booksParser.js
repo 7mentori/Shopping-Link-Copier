@@ -6,11 +6,7 @@
     label: "Books.com.tw",
     resolve: function () {
       const title = root.SLC.extractTitle("books");
-      const canonical = document.querySelector('link[rel="canonical"]')?.href;
-      const canonicalSite = canonical ? root.SLC.getSite(canonical) : null;
-      const candidate = canonicalSite?.id === "books" && root.SLC.isProductPage(canonicalSite, canonical) ? canonical : location.href;
-      const url = root.SLC.normalizeUrl(candidate, "books");
-      return { title, url, site: "books" };
+      return { title, url: root.SLC.productUrl("books"), site: "books" };
     }
   };
 })(globalThis);

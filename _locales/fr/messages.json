@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Shopping Link Copier"
+  },
+  "extDescription": {
+    "message": "Copiez en un clic le titre du produit et son URL sans les principaux paramètres de suivi."
+  },
+  "actionTitle": {
+    "message": "Copier le titre et l’URL du produit"
+  },
+  "commandCopy": {
+    "message": "Copier le titre et l’URL du produit"
+  },
+  "floatingButtonTitle": {
+    "message": "Copier le titre et l’URL du produit"
+  },
+  "unsupportedPage": {
+    "message": "Ce site n’est pas pris en charge"
+  },
+  "appName": {
+    "message": "Shopping Link Copier"
+  },
+  "appSubtitle": {
+    "message": "Copiez le titre et le lien du produit en un clic"
+  },
+  "generalSettings": {
+    "message": "Général"
+  },
+  "floatingEnabled": {
+    "message": "Afficher le bouton flottant"
+  },
+  "floatingEnabledDesc": {
+    "message": "Ajoute un bouton de copie sur les fiches produit compatibles."
+  },
+  "floatingPosition": {
+    "message": "Position du bouton flottant"
+  },
+  "floatingPositionDesc": {
+    "message": "Déplacez le bouton sur une fiche produit. Sa position est enregistrée automatiquement."
+  },
+  "resetPosition": {
+    "message": "Réinitialiser"
+  },
+  "copySettings": {
+    "message": "Copie"
+  },
+  "showNotification": {
+    "message": "Confirmer la copie"
+  },
+  "showNotificationDesc": {
+    "message": "Affiche un message une fois la copie terminée."
+  },
+  "notificationDuration": {
+    "message": "Durée de la confirmation"
+  },
+  "notificationDurationDesc": {
+    "message": "Choisissez la durée d’affichage du message."
+  },
+  "oneSecond": {
+    "message": "1 seconde"
+  },
+  "twoSeconds": {
+    "message": "2 secondes"
+  },
+  "threeSeconds": {
+    "message": "3 secondes"
+  },
+  "fiveSeconds": {
+    "message": "5 secondes"
+  },
+  "copyFormat": {
+    "message": "Format de copie"
+  },
+  "supportedWebsites": {
+    "message": "Sites pris en charge"
+  },
+  "websitesDesc": {
+    "message": "Activez ou désactivez la copie pour chaque site."
+  },
+  "version": {
+    "message": "Version"
+  },
+  "developer": {
+    "message": "Développement"
+  },
+  "settingsSaved": {
+    "message": "Paramètres enregistrés"
+  },
+  "websitePchome": {
+    "message": "PChome 24h"
+  },
+  "websiteMomo": {
+    "message": "momo Shopping"
+  },
+  "websiteShopee": {
+    "message": "Shopee Taiwan"
+  },
+  "websiteYahoo": {
+    "message": "Yahoo Shopping Taiwan"
+  },
+  "websiteBooks": {
+    "message": "Books.com.tw"
+  },
+  "websiteEslite": {
+    "message": "Eslite Online"
+  },
+  "websiteEtmall": {
+    "message": "ETMall"
+  },
+  "websiteCoupang": {
+    "message": "Coupang Taiwan"
+  },
+  "appendBlankLines": {
+    "message": "Ajouter une ligne vide après l’URL"
+  },
+  "appendBlankLinesDesc": {
+    "message": "Ajoute deux sauts de ligne après l’URL. Activé par défaut."
+  },
+  "websiteTrplus": {
+    "message": "TRPLUS"
+  },
+  "includeStoreSource": {
+    "message": "Ajouter le nom du site avant le titre"
+  },
+  "includeStoreSourceDesc": {
+    "message": "Le titre commence par le nom du site entre crochets. Activé par défaut."
+  },
+  "websiteRuten": {
+    "message": "Ruten Marketplace"
+  },
+  "previewTitle": {
+    "message": "[Nom du site] Titre du produit"
+  },
+  "productPageNotDetected": {
+    "message": "Fiche produit non détectée"
+  },
+  "titleNotFound": {
+    "message": "Impossible de lire le titre du produit"
+  },
+  "urlInvalid": {
+    "message": "Impossible d’obtenir une URL de produit valide"
+  },
+  "parserNotFound": {
+    "message": "L’analyse de ce site est indisponible"
+  },
+  "websiteDisabled": {
+    "message": "La copie est désactivée pour ce site"
+  },
+  "copyFailed": {
+    "message": "Échec de la copie. Veuillez réessayer."
+  },
+  "copySuccess": {
+    "message": "Titre et URL du produit copiés !"
+  }
+}

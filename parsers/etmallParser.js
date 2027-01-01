@@ -6,11 +6,7 @@
     label: "ETMall",
     resolve: function () {
       const title = root.SLC.extractTitle("etmall");
-      const canonical = document.querySelector('link[rel="canonical"]')?.href;
-      const canonicalSite = canonical ? root.SLC.getSite(canonical) : null;
-      const candidate = canonicalSite?.id === "etmall" && root.SLC.isProductPage(canonicalSite, canonical) ? canonical : location.href;
-      const url = root.SLC.normalizeUrl(candidate, "etmall");
-      return { title, url, site: "etmall" };
+      return { title, url: root.SLC.productUrl("etmall"), site: "etmall" };
     }
   };
 })(globalThis);

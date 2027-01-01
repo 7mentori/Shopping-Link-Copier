@@ -1,24 +1,49 @@
 (function (root) {
-  function walkJson(value, found) {
-    if (!value || typeof value !== "object") return;
-    if (Array.isArray(value)) { value.forEach(v => walkJson(v, found)); return; }
-    const type = value["@type"];
-    const types = Array.isArray(type) ? type : [type];
-    if (types.some(t => String(t || "").toLowerCase() === "product") && typeof value.name === "string") {
-      found.push(value.name);
+  // Only page-level products can establish that an unfamiliar route is a product.
+  // Nested data can help with titles on known routes, except in recommendation lists.
+  function readProductJsonLd(includeNested = false) {
+    const main = [];
+    const products = [];
+    const nested = [];
+    let list = false;
+
+    function inspect(node, bucket) {
+      if (!node || typeof node !== "object") return;
+      if (Array.isArray(node)) {
+        for (const entry of node) inspect(entry, bucket);
+        return;
+      }
+      const types = [].concat(node["@type"] || []).map(t => String(t).toLowerCase());
+      if (types.includes("itemlist") || types.includes("collectionpage")) {
+        if (bucket !== nested) list = true;
+        return;
+      }
+      if (types.includes("product") && typeof node.name === "string" && node.name.trim()) {
+        bucket.push(node.name);
+        return;
+      }
+      if (node["@graph"]) inspect(node["@graph"], bucket);
+      if (node.mainEntity) inspect(node.mainEntity, bucket === nested ? nested : main);
+      if (includeNested && !main.length && !products.length && !nested.length) {
+        for (const [key, child] of Object.entries(node)) {
+          if (key !== "@graph" && key !== "mainEntity" && key !== "itemListElement") inspect(child, nested);
+        }
+      }
     }
-    if (value["@graph"]) walkJson(value["@graph"], found);
-    for (const [key, child] of Object.entries(value)) {
-      if (key !== "@graph" && child && typeof child === "object") walkJson(child, found);
+
+    for (const script of document.querySelectorAll('script[type="application/ld+json"]')) {
+      try { inspect(JSON.parse(script.textContent), products); } catch (_) {}
     }
+    const primary = main.length ? main : products;
+    return {
+      title: primary[0] || nested[0] || "",
+      single: primary.length === 1,
+      list: !main.length && (list || products.length > 1)
+    };
   }
 
   function findProductJsonLd() {
-    const found = [];
-    document.querySelectorAll('script[type="application/ld+json"]').forEach(script => {
-      try { walkJson(JSON.parse(script.textContent), found); } catch (_) {}
-    });
-    return found.find(Boolean) || "";
+    return readProductJsonLd(true).title;
   }
 
   function clean(value) {
@@ -138,6 +163,7 @@
   }
 
   root.SLC = root.SLC || {};
+  root.SLC.readProductJsonLd = readProductJsonLd;
   root.SLC.findProductJsonLd = findProductJsonLd;
   root.SLC.extractTitle = extract;
 })(globalThis);

@@ -15,8 +15,8 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   // The migration marker prevents future updates from overwriting user preferences.
   if (!saved.copyFormatDefaultsMigrated) {
     if (details.reason === "update") {
-      migrated.appendBlankLines = true;
-      migrated.includeStoreSource = true;
+      migrated.appendBlankLines ??= true;
+      migrated.includeStoreSource ??= true;
     }
     migrated.copyFormatDefaultsMigrated = true;
   }

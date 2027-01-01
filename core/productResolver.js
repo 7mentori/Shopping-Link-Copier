@@ -11,7 +11,8 @@
     if (!data.url) return { success: false, error: "URL_INVALID", site: site.id };
     let parsed;
     try { parsed = new URL(data.url); } catch (_) { return { success: false, error: "URL_INVALID", site: site.id }; }
-    if (parsed.hostname !== location.hostname) return { success: false, error: "URL_INVALID", site: site.id };
+    if (parsed.protocol !== "https:" || parsed.origin !== new URL(location.href).origin ||
+        parsed.username || parsed.password) return { success: false, error: "URL_INVALID", site: site.id };
     return { success: true, title: data.title, url: data.url, site: site.id };
   }
   root.SLC = root.SLC || {};

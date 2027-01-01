@@ -48,7 +48,7 @@ function renderWebsites() {
     const input = document.createElement("input");
     input.type = "checkbox";
     input.checked = current.websites[id] !== false;
-    input.setAttribute("aria-label", `${t(WEBSITE_NAMES[id], id)} enabled`);
+    input.setAttribute("aria-label", name.textContent);
     const slider = document.createElement("span");
     input.addEventListener("change", async () => {
       current.websites[id] = input.checked;

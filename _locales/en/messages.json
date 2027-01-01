@@ -127,5 +127,29 @@
   },
   "websiteRuten": {
     "message": "Ruten Marketplace"
+  },
+  "previewTitle": {
+    "message": "[Store name] Product title"
+  },
+  "productPageNotDetected": {
+    "message": "Product page not detected"
+  },
+  "titleNotFound": {
+    "message": "Unable to retrieve product title"
+  },
+  "urlInvalid": {
+    "message": "Unable to obtain a valid product URL"
+  },
+  "parserNotFound": {
+    "message": "The website parser is unavailable"
+  },
+  "websiteDisabled": {
+    "message": "Copying is disabled for this website"
+  },
+  "copyFailed": {
+    "message": "Copy failed. Please try again"
+  },
+  "copySuccess": {
+    "message": "Product title and URL copied!"
   }
 }

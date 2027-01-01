@@ -127,5 +127,29 @@
   },
   "websiteRuten": {
     "message": "露天拍賣"
+  },
+  "previewTitle": {
+    "message": "[商店名稱] 商品標題"
+  },
+  "productPageNotDetected": {
+    "message": "無法辨識商品頁面"
+  },
+  "titleNotFound": {
+    "message": "無法取得商品標題"
+  },
+  "urlInvalid": {
+    "message": "無法取得有效的商品網址"
+  },
+  "parserNotFound": {
+    "message": "目前網站的解析模組尚未就緒"
+  },
+  "websiteDisabled": {
+    "message": "此網站已停用複製功能"
+  },
+  "copyFailed": {
+    "message": "複製失敗，請稍後再試"
+  },
+  "copySuccess": {
+    "message": "已複製商品標題與網址！"
   }
 }

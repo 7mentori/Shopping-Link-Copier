@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Shopping Link Copier"
+  },
+  "extDescription": {
+    "message": "클릭 한 번으로 상품명과 정리된 상품 URL을 복사합니다."
+  },
+  "actionTitle": {
+    "message": "상품명과 URL 복사"
+  },
+  "commandCopy": {
+    "message": "상품명과 URL 복사"
+  },
+  "floatingButtonTitle": {
+    "message": "상품명과 URL 복사"
+  },
+  "unsupportedPage": {
+    "message": "지원하지 않는 사이트입니다"
+  },
+  "appName": {
+    "message": "Shopping Link Copier"
+  },
+  "appSubtitle": {
+    "message": "클릭 한 번으로 상품명과 정리된 URL 복사"
+  },
+  "generalSettings": {
+    "message": "일반 설정"
+  },
+  "floatingEnabled": {
+    "message": "플로팅 버튼 표시"
+  },
+  "floatingEnabledDesc": {
+    "message": "지원하는 상품 페이지에 복사 버튼을 표시합니다."
+  },
+  "floatingPosition": {
+    "message": "플로팅 버튼 위치"
+  },
+  "floatingPositionDesc": {
+    "message": "상품 페이지에서 버튼을 드래그하면 위치가 자동으로 저장됩니다."
+  },
+  "resetPosition": {
+    "message": "위치 초기화"
+  },
+  "copySettings": {
+    "message": "복사 설정"
+  },
+  "showNotification": {
+    "message": "복사 완료 알림 표시"
+  },
+  "showNotificationDesc": {
+    "message": "복사가 완료되면 짧은 메시지를 표시합니다."
+  },
+  "notificationDuration": {
+    "message": "알림 표시 시간"
+  },
+  "notificationDurationDesc": {
+    "message": "복사 완료 알림을 표시할 시간을 선택합니다."
+  },
+  "oneSecond": {
+    "message": "1초"
+  },
+  "twoSeconds": {
+    "message": "2초"
+  },
+  "threeSeconds": {
+    "message": "3초"
+  },
+  "fiveSeconds": {
+    "message": "5초"
+  },
+  "copyFormat": {
+    "message": "복사 형식"
+  },
+  "supportedWebsites": {
+    "message": "지원 사이트"
+  },
+  "websitesDesc": {
+    "message": "사이트별로 복사 기능을 켜거나 끌 수 있습니다."
+  },
+  "version": {
+    "message": "버전"
+  },
+  "developer": {
+    "message": "개발자"
+  },
+  "settingsSaved": {
+    "message": "설정이 저장되었습니다"
+  },
+  "websitePchome": {
+    "message": "PChome 24h"
+  },
+  "websiteMomo": {
+    "message": "momo Shopping"
+  },
+  "websiteShopee": {
+    "message": "Shopee Taiwan"
+  },
+  "websiteYahoo": {
+    "message": "Yahoo Shopping Taiwan"
+  },
+  "websiteBooks": {
+    "message": "Books.com.tw"
+  },
+  "websiteEslite": {
+    "message": "Eslite Online"
+  },
+  "websiteEtmall": {
+    "message": "ETMall"
+  },
+  "websiteCoupang": {
+    "message": "Coupang Taiwan"
+  },
+  "appendBlankLines": {
+    "message": "URL 뒤에 빈 줄 추가"
+  },
+  "appendBlankLinesDesc": {
+    "message": "URL 뒤에 줄바꿈을 두 번 추가합니다. 기본값은 켜짐입니다."
+  },
+  "websiteTrplus": {
+    "message": "TRPLUS"
+  },
+  "includeStoreSource": {
+    "message": "상품명 앞에 쇼핑몰 이름 추가"
+  },
+  "includeStoreSourceDesc": {
+    "message": "상품명 앞에 [PChome 24h購物] 등을 붙입니다. 기본값은 켜짐입니다."
+  },
+  "websiteRuten": {
+    "message": "Ruten Marketplace"
+  },
+  "previewTitle": {
+    "message": "[쇼핑몰 이름] 상품명"
+  },
+  "productPageNotDetected": {
+    "message": "상품 페이지를 인식할 수 없습니다"
+  },
+  "titleNotFound": {
+    "message": "상품명을 가져올 수 없습니다"
+  },
+  "urlInvalid": {
+    "message": "유효한 상품 URL을 가져올 수 없습니다"
+  },
+  "parserNotFound": {
+    "message": "이 사이트의 분석 기능을 사용할 수 없습니다"
+  },
+  "websiteDisabled": {
+    "message": "이 사이트에서는 복사 기능이 꺼져 있습니다"
+  },
+  "copyFailed": {
+    "message": "복사하지 못했습니다. 다시 시도해 주세요"
+  },
+  "copySuccess": {
+    "message": "상품명과 URL을 복사했습니다"
+  }
+}

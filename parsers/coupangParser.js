@@ -6,11 +6,7 @@
     label: "Coupang",
     resolve: function () {
       const title = root.SLC.extractTitle("coupang");
-      const canonical = document.querySelector('link[rel="canonical"]')?.href;
-      const canonicalSite = canonical ? root.SLC.getSite(canonical) : null;
-      const candidate = canonicalSite?.id === "coupang" && root.SLC.isProductPage(canonicalSite, canonical) ? canonical : location.href;
-      const url = root.SLC.normalizeUrl(candidate, "coupang");
-      return { title, url, site: "coupang" };
+      return { title, url: root.SLC.productUrl("coupang"), site: "coupang" };
     }
   };
 })(globalThis);

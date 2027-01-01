@@ -21,21 +21,19 @@
   let position = { ...defaults.floatingPosition };
   let toastTimer = null;
 
-  const messages = {
-    PRODUCT_PAGE_NOT_DETECTED: ["無法辨識商品頁面", "Product page not detected"],
-    TITLE_NOT_FOUND: ["無法取得商品標題", "Unable to retrieve product title"],
-    URL_INVALID: ["無法取得有效的商品網址", "Unable to obtain a valid product URL"],
-    PARSER_NOT_FOUND: ["目前網站的解析模組尚未就緒", "The website parser is unavailable"],
-    WEBSITE_DISABLED: ["此網站已停用複製功能", "Copying is disabled for this website"],
-    UNSUPPORTED: ["目前網站尚未支援", "Website not supported"],
-    COPY_FAILED: ["複製失敗，請稍後再試", "Copy failed. Please try again"],
-    SUCCESS: ["已複製商品標題與網址！", "Product title and URL copied!"]
+  const messageKeys = {
+    PRODUCT_PAGE_NOT_DETECTED: "productPageNotDetected",
+    TITLE_NOT_FOUND: "titleNotFound",
+    URL_INVALID: "urlInvalid",
+    PARSER_NOT_FOUND: "parserNotFound",
+    WEBSITE_DISABLED: "websiteDisabled",
+    UNSUPPORTED: "unsupportedPage",
+    COPY_FAILED: "copyFailed",
+    SUCCESS: "copySuccess"
   };
-
-  function langIndex() {
-    return (chrome.i18n.getUILanguage() || "en").toLowerCase().startsWith("zh-tw") ? 0 : 1;
+  function msg(code) {
+    return chrome.i18n.getMessage(messageKeys[code] || "copyFailed");
   }
-  function msg(code) { return messages[code]?.[langIndex()] || code; }
 
   async function loadSettings() {
     try {
@@ -134,6 +132,7 @@
     </style><button class="slc-btn" type="button" aria-label="Copy product title and URL" title="Copy product title and URL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg></button>`;
     button = shadow.querySelector("button");
     button.title = chrome.i18n.getMessage("floatingButtonTitle") || "Copy product title and URL";
+    button.setAttribute("aria-label", button.title);
     button.addEventListener("pointerdown", onPointerDown);
     button.addEventListener("pointermove", onPointerMove);
     button.addEventListener("pointerup", onPointerUp);

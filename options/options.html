@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shopping Link Copier</title>
+  <title data-i18n="appName">Shopping Link Copier</title>
   <link rel="stylesheet" href="options.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg>
       </div>
       <div><h1 data-i18n="appName">Shopping Link Copier</h1><p data-i18n="appSubtitle">Copy product title and clean URL in one click</p></div>
-      <span class="version" id="version">1.0.0</span>
+      <span class="version" id="version">1.0.1</span>
     </header>
 
     <section class="section">
@@ -51,7 +51,7 @@
         <div><label for="appendBlankLines" data-i18n="appendBlankLines">Add blank lines after copied URL</label><p data-i18n="appendBlankLinesDesc">Append two line breaks after the URL. Enabled by default.</p></div>
         <label class="switch"><input id="appendBlankLines" type="checkbox"><span></span></label>
       </div>
-      <div class="format-preview"><span data-i18n="copyFormat">Copy format</span><pre>[Store name] Product title
+      <div class="format-preview"><span data-i18n="copyFormat">Copy format</span><pre><span data-i18n="previewTitle">[Store name] Product title</span>
 https://example.com/product/123</pre></div>
     </section>
 
@@ -62,7 +62,7 @@ https://example.com/product/123</pre></div>
 
 
     <footer class="footer">
-      <div><strong data-i18n="appName">Shopping Link Copier</strong><span> · <span data-i18n="version">Version</span> <span id="footerVersion">1.0.0</span></span></div>
+      <div><strong data-i18n="appName">Shopping Link Copier</strong><span> · <span data-i18n="version">Version</span> <span id="footerVersion">1.0.1</span></span></div>
       <div><span data-i18n="developer">Developer</span>: 7mentori · <a href="https://github.com/7mentori/Shopping-Link-Copier" target="_blank" rel="noreferrer">GitHub</a></div>
     </footer>
     <div id="savedMessage" class="saved-message" role="status" aria-live="polite"></div>

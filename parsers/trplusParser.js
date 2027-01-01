@@ -6,10 +6,7 @@
     label: "特力屋",
     resolve: function () {
       const title = root.SLC.extractTitle("trplus");
-      const canonical = document.querySelector('link[rel="canonical"]')?.href;
-      const canonicalSite = canonical ? root.SLC.getSite(canonical) : null;
-      const candidate = canonicalSite?.id === "trplus" && root.SLC.isProductPage(canonicalSite, canonical) ? canonical : location.href;
-      return { title, url: root.SLC.normalizeUrl(candidate, "trplus"), site: "trplus" };
+      return { title, url: root.SLC.productUrl("trplus"), site: "trplus" };
     }
   };
 })(globalThis);

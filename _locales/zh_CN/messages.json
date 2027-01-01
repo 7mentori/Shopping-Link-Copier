@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "购物商品链接一键复制器"
+  },
+  "extDescription": {
+    "message": "一键复制商品标题和清理后的商品网址。"
+  },
+  "actionTitle": {
+    "message": "复制商品标题和网址"
+  },
+  "commandCopy": {
+    "message": "复制商品标题和网址"
+  },
+  "floatingButtonTitle": {
+    "message": "复制商品标题和网址"
+  },
+  "unsupportedPage": {
+    "message": "暂不支持此网站"
+  },
+  "appName": {
+    "message": "购物商品链接一键复制器"
+  },
+  "appSubtitle": {
+    "message": "一键复制商品标题和清理后的网址"
+  },
+  "generalSettings": {
+    "message": "常规设置"
+  },
+  "floatingEnabled": {
+    "message": "显示悬浮按钮"
+  },
+  "floatingEnabledDesc": {
+    "message": "在支持的商品页上显示复制按钮。"
+  },
+  "floatingPosition": {
+    "message": "悬浮按钮位置"
+  },
+  "floatingPositionDesc": {
+    "message": "在商品页上拖动按钮，位置会自动保存。"
+  },
+  "resetPosition": {
+    "message": "重置位置"
+  },
+  "copySettings": {
+    "message": "复制设置"
+  },
+  "showNotification": {
+    "message": "显示复制成功提示"
+  },
+  "showNotificationDesc": {
+    "message": "复制成功后显示简短提示。"
+  },
+  "notificationDuration": {
+    "message": "提示时长"
+  },
+  "notificationDurationDesc": {
+    "message": "设置复制成功提示的显示时间。"
+  },
+  "oneSecond": {
+    "message": "1 秒"
+  },
+  "twoSeconds": {
+    "message": "2 秒"
+  },
+  "threeSeconds": {
+    "message": "3 秒"
+  },
+  "fiveSeconds": {
+    "message": "5 秒"
+  },
+  "copyFormat": {
+    "message": "复制格式"
+  },
+  "supportedWebsites": {
+    "message": "支持的网站"
+  },
+  "websitesDesc": {
+    "message": "可以单独启用或停用每个购物网站。"
+  },
+  "version": {
+    "message": "版本"
+  },
+  "developer": {
+    "message": "开发者"
+  },
+  "settingsSaved": {
+    "message": "设置已保存"
+  },
+  "websitePchome": {
+    "message": "PChome 24h"
+  },
+  "websiteMomo": {
+    "message": "momo 购物网"
+  },
+  "websiteShopee": {
+    "message": "虾皮购物"
+  },
+  "websiteYahoo": {
+    "message": "Yahoo 购物中心"
+  },
+  "websiteBooks": {
+    "message": "博客来"
+  },
+  "websiteEslite": {
+    "message": "诚品在线"
+  },
+  "websiteEtmall": {
+    "message": "东森购物"
+  },
+  "websiteCoupang": {
+    "message": "Coupang 酷澎"
+  },
+  "appendBlankLines": {
+    "message": "在网址后添加空行"
+  },
+  "appendBlankLinesDesc": {
+    "message": "在网址后添加两个换行符。默认开启。"
+  },
+  "websiteTrplus": {
+    "message": "特力屋"
+  },
+  "includeStoreSource": {
+    "message": "在标题前添加商店名称"
+  },
+  "includeStoreSourceDesc": {
+    "message": "在标题前添加带方括号的商店名称。默认开启。"
+  },
+  "websiteRuten": {
+    "message": "露天拍卖"
+  },
+  "previewTitle": {
+    "message": "[商店名称] 商品标题"
+  },
+  "productPageNotDetected": {
+    "message": "无法识别商品页"
+  },
+  "titleNotFound": {
+    "message": "无法获取商品标题"
+  },
+  "urlInvalid": {
+    "message": "无法获取有效的商品网址"
+  },
+  "parserNotFound": {
+    "message": "网站解析模块不可用"
+  },
+  "websiteDisabled": {
+    "message": "已停用此网站的复制功能"
+  },
+  "copyFailed": {
+    "message": "复制失败，请重试"
+  },
+  "copySuccess": {
+    "message": "已复制商品标题和网址！"
+  }
+}
