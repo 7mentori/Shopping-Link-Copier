@@ -1,72 +1,125 @@
-<h1 align="center"><img src="icons/icon48.png" width="34" alt=""> Shopping Link Copier · 購物連結複製器</h1>
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-TW.md">繁體中文</a> · <a href="docs/README.zh_CN.md">简体中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.es.md">Español</a>
+</p>
 
-**繁體中文** · [English](docs/README.en.md) · [简体中文](docs/README.zh_CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md)
+<p align="center">
+  <img src="icons/icon128.png" width="72" alt="Shopping Link Copier logo">
+</p>
 
-在台灣 10 個購物網站，一鍵複製商品名稱與清理過的網址，貼到筆記或聊天裡。
+<h1 align="center">Shopping Link Copier</h1>
 
-**[下載預覽版 · v1.0.1 ZIP](https://github.com/7mentori/Shopping-Link-Copier/releases/download/v1.0.1/Shopping-Link-Copier-v1.0.1.zip)**　·　[最新正式版](https://github.com/7mentori/Shopping-Link-Copier/releases/latest)　·　[更新紀錄](CHANGELOG.md)　·　[MIT](LICENSE)
+<p align="center">
+  Copy the product name and a clean link from 10 Taiwanese stores. Paste both into a chat, a shopping list or a price comparison.
+</p>
 
-![特力屋商品頁右側的浮動複製按鈕與「已複製商品標題與網址」提示](docs/images/zh_TW/copy.png)
+<p align="center">
+  <a href="https://github.com/7mentori/Shopping-Link-Copier/releases/latest"><img src="https://img.shields.io/github/v/release/7mentori/Shopping-Link-Copier?label=stable&amp;color=16765A" alt="Stable release"></a>
+  <a href="https://github.com/7mentori/Shopping-Link-Copier/releases"><img src="https://img.shields.io/github/v/release/7mentori/Shopping-Link-Copier?include_prereleases&amp;label=preview&amp;color=315BC4" alt="Latest version including pre-releases"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/7mentori/Shopping-Link-Copier?color=555D6D" alt="License MIT"></a>
+</p>
 
-### 實際貼上結果
+<p align="center">
+  <a href="https://github.com/7mentori/Shopping-Link-Copier/releases/download/v1.0.1/Shopping-Link-Copier-v1.0.1.zip"><strong>Pre-release v1.0.1 · Extension ZIP</strong></a> &nbsp;·&nbsp; <a href="https://github.com/7mentori/Shopping-Link-Copier/releases/download/v1.0.0/Shopping-Link-Copier-v1.0.0-source.zip"><strong>Stable v1.0.0 · Source ZIP</strong></a><br>
+  <a href="https://github.com/7mentori/Shopping-Link-Copier/releases/tag/v1.0.1">Release notes · v1.0.1</a> &nbsp;·&nbsp; <a href="https://github.com/7mentori/Shopping-Link-Copier/releases">All releases</a>
+</p>
 
-這是上圖的特力屋商品。原連結中的 `?utm_source=readme` 已移除，商品編號 `014384440` 則完整保留。
+![TRPLUS product page with the floating copy button beside the product title and a confirmation at bottom right](docs/screenshots/chrome-copy-en.png)
+
+*TRPLUS in Chrome · Drag the copy button next to the product title and click it. The confirmation appears at bottom right. The screenshots show the pre-release.*
+
+[Install](#install) · [Copy](#copy) · [Options](#options) · [Stores](#stores) · [FAQ](#faq) · [Development](#development) · [Changes](#changes)
+
+## Install
+
+Use desktop Chrome 102 or later on Windows, macOS or Linux. The same ZIP works across CPU architectures. No build or account is needed.
+
+1. Extract **one** ZIP to a permanent folder. The stable source ZIP has a `Shopping-Link-Copier` subfolder. The preview has `manifest.json` at the top level.
+2. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`. Refresh any open product tabs.
+
+> Upgrading? Replace the extension files in the same folder and click **Reload** in Chrome. Keep the extension installed to retain its settings.
+
+## Copy
+
+Open a single product page. Click the **floating button** on the right or the **extension icon** in the Chrome toolbar, then paste into a note or message. You can pin the icon from Chrome’s Extensions menu.
+
+### What gets pasted
+
+This is the item in the screenshot. The extension removed `?utm_source=readme` and kept the product ID `014384440`.
 
 ```text
 [特力屋] 泰國DKW 提把收納籃 沉穩灰 L
 https://www.trplus.com.tw/p/014384440
 ```
 
-## 安裝到 Chrome 102+
+Drag the button to move it. Its position is saved automatically. Here it sits next to the product title.
 
-1. 下載上方的預覽版 ZIP，解壓縮到要長期保留的資料夾。
-2. 在 Chrome 開啟 `chrome://extensions`，打開右上角的 **開發人員模式**。
-3. 按 **載入未封裝項目**，選取直接包含 `manifest.json` 的資料夾。重新整理已開啟的商品頁。
+![Copy button moved between the product title and the heart icon](docs/screenshots/chrome-drag.png)
 
-## 複製與調整位置
+## Options
 
-開啟單一商品頁，點右側的**浮動按鈕**或 Chrome 工具列上的**擴充功能圖示**。接著到筆記或訊息視窗貼上。若工具列沒有圖示，可從 Chrome 的擴充功能選單釘選。
+Open the extension’s **Options** from Chrome’s Extensions menu. Changes are saved automatically.
 
-按住浮動按鈕拖曳即可換位置。下圖把按鈕移到了商品標題旁，位置會自動記住。
-
-![拖曳後的複製按鈕位於商品標題與愛心圖示之間](docs/images/zh_TW/position.png)
-
-## 自訂複製格式
-
-在 Chrome 的擴充功能選單開啟本擴充功能的**選項**。變更會自動儲存。
-
-| 設定 | 預設值 | 可以調整的內容 |
+| Setting | Default | What it does |
 | --- | --- | --- |
-| 浮動按鈕 | 開啟 | 隱藏或恢復預設位置。隱藏後仍可從工具列複製。 |
-| 商店來源 | 開啟 | 在商品名前加上方括號標示的商店名稱。 |
-| 網址後空白行 | 開啟 | 在網址後加兩個換行，讓連續貼上的商品分開。 |
-| 成功提示 | 2 秒 | 關閉提示，或選擇 1、2、3、5 秒。 |
-| 支援網站 | 全部開啟 | 逐站開關。停用後，兩種複製方式都會停用。 |
+| Floating button | On | Hide it or reset its position. The toolbar still works when the button is hidden. |
+| Store name | On | Prefix the title with the store name in brackets. |
+| Blank line | On | Add two line breaks after the URL to separate consecutive items. |
+| Confirmation | 2 seconds | Turn it off or choose 1, 2, 3 or 5 seconds. |
+| Supported sites | All on | Switch off a site to disable both copy methods there. |
 
 <details>
-<summary>查看完整設定畫面</summary>
+<summary>View the full settings screen</summary>
 
-![繁體中文設定頁，包含複製格式預覽與十個網站的獨立開關](docs/images/zh_TW/settings.png)
+![English options page with the copy format preview and individual switches for ten stores](docs/screenshots/chrome-settings-en.png)
 
 </details>
 
-## 支援網站
+## Stores
 
-PChome 24h 購物 · momo 購物網 · 蝦皮購物 · Yahoo 購物中心 · 博客來<br>
-誠品線上 · 東森購物 · Coupang 酷澎 · 特力屋 · 露天拍賣
+PChome 24h · momo · Shopee Taiwan · Yahoo Shopping Taiwan · Books.com.tw<br>
+Eslite Online · ETMall · Coupang Taiwan · TRPLUS · Ruten
 
-介面會依 Chrome 語言切換，提供繁中、簡中、英文、日文、韓文、法文和西班牙文，其他語言使用英文。複製時保留商品原名。
+The interface follows Chrome’s language and supports English, Traditional and Simplified Chinese, Japanese, Korean, French and Spanish. Other languages fall back to English. Product names stay in their original language.
 
-## 隱私與使用限制
+## FAQ
 
-擴充功能在瀏覽器內解析商品，設定保存在本機，不會把商品資料傳送到外部服務。剪貼簿權限僅限寫入。
+### Why is the button missing, or the title wrong?
 
-搜尋與分類頁不適用。若沒看到按鈕，請確認網站和浮動按鈕已啟用，並等待商品頁載入。網站改版、登入或驗證頁可能影響辨識。分享特定規格前，請用清理後的連結確認顏色或尺寸。
+Use a product page instead of a list of search results or a category. If the button is missing, check the site and floating button switches, then let the page finish loading. Layout changes, sign-in screens and verification pages can affect detection. Reopen a cleaned link to check the color or size before sharing a specific variant.
 
-## 開發與測試
+### Can I copy without the store name?
 
-直接載入原始碼即可，無須建置。在專案根目錄用 Node.js 執行下列指令。自動測試使用模擬頁面與 Chrome API，實站檢查請參考[測試計畫](TEST_PLAN.md)。
+Turn off the store prefix. The title and link stay on separate lines. To put the next item directly below the link, turn off the blank line too.
+
+### What happens to tracking and product IDs?
+
+The extension removes common tracking parameters. The preview turns Shopee links into `/product/{shopId}/{itemId}` and checks `gdid` on Yahoo’s `gdsale.asp` pages. It falls back to the current product URL if the canonical link points elsewhere.
+
+### Privacy and limitations
+
+The extension processes product details in the browser and saves settings locally. It sends no product data to an external service and can write to the clipboard without reading it.
+
+## Development
+
+The toolbar calls the service worker in `background/`. Both buttons use `content/` to copy. The modules in `core/` detect the page and validate the title and URL with a site adapter in `parsers/`. Preferences in `options/` use `chrome.storage.local`.
+
+Tested with Node.js 24. Load the source directly without a build step. Run the following from the repository root with Node.js. The automated checks simulate pages and Chrome APIs. For live checks, see the [test plan](TEST_PLAN.md).
 
 ```bash
 node --test tests/test-*.js
 ```
+
+## Changes
+
+**[v1.0.1 · Pre-release](https://github.com/7mentori/Shopping-Link-Copier/releases/tag/v1.0.1)** · 2027-01-01<br>
+Safer product links, better handling of Shopee and Yahoo, and seven interface languages. Previously disabled copy options stay off after an update.
+
+**[v1.0.0 · Stable](https://github.com/7mentori/Shopping-Link-Copier/releases/tag/v1.0.0)** · 2026-11-26<br>
+Ten shopping sites, two copy buttons and English and Traditional Chinese interfaces.
+
+[Full changelog](CHANGELOG.md) · [All releases](https://github.com/7mentori/Shopping-Link-Copier/releases)
+
+---
+
+Author · [7mentori](https://github.com/7mentori)　/　License · [MIT](LICENSE)
